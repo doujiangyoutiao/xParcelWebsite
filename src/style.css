@@ -1,0 +1,54 @@
+/* 设计系统变量 */
+:root {
+  --primary: #2563eb;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --bg-white: #ffffff;
+  --bg-alt: #f8fafc; /* 浅灰色用于增加层次 */
+  --border: #e2e8f0;
+}
+
+html {
+  scroll-behavior: smooth; /* 解决菜单点击没反应的滑动效果 */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* 解决导航栏遮挡内容 */
+main {
+  padding-top: 70px;
+}
+
+/* 统一间距 */
+.section-py {
+  padding: 100px 0;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 导航链接全局样式 */
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* src/style.css 里的最终调整建议 */
+#hero { background: #ffffff; }
+
+#product {
+  background-color: #f8fafc;
+  margin-top: -100px; /* 关键：向上提，覆盖 Hero 尾部 */
+  border-radius: 60px 60px 0 0; /* 给 Product 顶部加圆角 */
+  box-shadow: 0 -30px 60px rgba(0,0,0,0.03);
+  z-index: 5;
+  position: relative;
+}
